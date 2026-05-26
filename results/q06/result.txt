@@ -1,0 +1,76 @@
++---------------------------------------+-------------+-----------+-------------+
+|Product_Category_Name                  |Total_Revenue|Total_Price|Total_Freight|
++---------------------------------------+-------------+-----------+-------------+
+|Health_Beauty                          |885191.12    |772238.15  |112952.97    |
+|Watches_Gifts                          |771986.75    |708850.94  |63135.81     |
+|Bed_Bath_Table                         |650794.7     |538069.26  |112725.44    |
+|Sports_Leisure                         |621999.34    |532566.49  |89432.85     |
+|Computers_Accessories                  |594771.04    |505476.31  |89294.73     |
+|Housewares                             |491576.96    |399888.1   |91688.86     |
+|Furniture_Decor                        |476466.13    |386668.59  |89797.54     |
+|Auto                                   |404210.57    |347631.15  |56579.42     |
+|Baby                                   |299052.56    |256800.7   |42251.86     |
+|Cool_Stuff                             |273910.05    |240559.2   |33350.85     |
+|Garden_Tools                           |259068.32    |215013.87  |44054.45     |
+|Telephony                              |217452.13    |180293.31  |37158.82     |
+|Perfumery                              |204562.54    |178462.17  |26100.37     |
+|Toys                                   |200634.07    |171506.03  |29128.04     |
+|Office_Furniture                       |181745.73    |143650.11  |38095.62     |
+|Stationery                             |164743.85    |136360.31  |28383.54     |
+|Pet_Shop                               |152804.94    |128544.03  |24260.91     |
+|Construction_Tools_Construction        |141187.34    |124362.31  |16825.03     |
+|Electronics                            |134265.45    |102928.59  |31336.86     |
+|Musical_Instruments                    |121476.31    |109614.95  |11861.36     |
+|Small_Appliances                       |97210.18     |89281.48   |7928.7       |
+|Home_Appliances_2                      |96291.6      |89252.86   |7038.74      |
+|#N/A                                   |90849.48     |78416.6    |12432.88     |
+|Fashion_Bags_Accessories               |85091.28     |70739.19   |14352.09     |
+|Luggage_Accessories                    |77374.65     |64293.79   |13080.86     |
+|Consoles_Games                         |72967.5      |65188.51   |7778.99      |
+|Home_Construction                      |69357.77     |59135.67   |10222.1      |
+|Computers                              |67860.8      |63732.34   |4128.46      |
+|Home_Appliances                        |66460.24     |56320.7    |10139.54     |
+|Small_Appliances_Home_Oven_And_Coffee  |49297.59     |46623.76   |2673.83      |
+|Agro_Industry_And_Commerce             |47262.18     |43351.27   |3910.91      |
+|Construction_Tools_Lights              |43867.84     |37026.52   |6841.32      |
+|Furniture_Living_Room                  |42774.14     |33632.15   |9141.99      |
+|Industry_Commerce_And_Business         |37332.84     |30573.44   |6759.4       |
+|Audio                                  |36258.83     |32960.94   |3297.89      |
+|Construction_Tools_Safety              |35409.3      |32279.72   |3129.58      |
+|Kitchen_Dining_Laundry_Garden_Furniture|34951.25     |27751.73   |7199.52      |
+|Books_General_Interest                 |32252.8      |27106.89   |5145.91      |
+|Fixed_Telephony                        |30497.86     |28505.28   |1992.58      |
+|Air_Conditioning                       |28889.12     |25064.86   |3824.26      |
+|Food                                   |25709.75     |20575.62   |5134.13      |
+|Home_Confort                           |24186.81     |20883.45   |3303.36      |
+|Signaling_And_Security                 |22413.09     |17066.24   |5346.85      |
+|Drinks                                 |21834.06     |17424.64   |4409.42      |
+|Costruction_Tools_Garden               |20492.69     |16808.2    |3684.49      |
+|Art                                    |17947.63     |14910.85   |3036.78      |
+|Books_Technical                        |16570.43     |13066.84   |3503.59      |
+|Furniture_Bedroom                      |13992.43     |11181.17   |2811.26      |
+|Costruction_Tools_Tools                |13448.2      |11816.66   |1631.54      |
+|Fashion_Shoes                          |10118.42     |8496.67    |1621.75      |
+|Food_Drink                             |10118.0      |7731.74    |2386.26      |
+|Market_Place                           |9364.01      |7565.57    |1798.44      |
+|Christmas_Supplies                     |8078.5       |5945.9     |2132.6       |
+|Cine_Photo                             |7253.71      |6238.46    |1015.25      |
+|Music                                  |4994.58      |4475.96    |518.62       |
+|Books_Imported                         |4090.71      |3515.86    |574.85       |
+|Party_Supplies                         |3278.41      |2621.79    |656.62       |
+|Fashion_Underwear_Beach                |3116.21      |2469.0     |647.21       |
+|Fashion_Male_Clothing                  |2810.41      |2301.87    |508.54       |
+|Furniture_Mattress_And_Upholstery      |2688.64      |1819.8     |868.84       |
+|Arts_And_Craftmanship                  |2008.92      |1662.12    |346.8        |
+|Diapers_And_Hygiene                    |1890.58      |1356.69    |533.89       |
+|Dvds_Blu_Ray                           |1674.85      |1132.71    |542.14       |
+|Tablets_Printing_Image                 |1541.83      |1267.96    |273.87       |
+|Flowers                                |1216.64      |839.54     |377.1        |
+|La_Cuisine                             |890.85       |781.0      |109.85       |
+|Fashio_Female_Clothing                 |783.37       |616.66     |166.71       |
+|Fashion_Sport                          |431.19       |369.5      |61.69        |
+|Home_Comfort_2                         |283.91       |151.09     |132.82       |
+|Fashion_Childrens_Clothes              |194.04       |169.97     |24.07        |
+|Cds_Dvds_Musicals                      |117.58       |65.0       |52.58        |
++---------------------------------------+-------------+-----------+-------------+
+

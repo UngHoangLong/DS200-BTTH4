@@ -1,0 +1,43 @@
++-------------+-----------------+-----------------------------+---------------+---------+
+|Table_Name   |File_Name        |Column_Name                  |Data_Type      |Row_Count|
++-------------+-----------------+-----------------------------+---------------+---------+
+|Orders       |Orders.csv       |Order_ID                     |StringType()   |99441    |
+|Orders       |Orders.csv       |Customer_Trx_ID              |StringType()   |99441    |
+|Orders       |Orders.csv       |Order_Status                 |StringType()   |99441    |
+|Orders       |Orders.csv       |Order_Purchase_Timestamp     |TimestampType()|99441    |
+|Orders       |Orders.csv       |Order_Approved_At            |TimestampType()|99441    |
+|Orders       |Orders.csv       |Order_Delivered_Carrier_Date |TimestampType()|99441    |
+|Orders       |Orders.csv       |Order_Delivered_Customer_Date|TimestampType()|99441    |
+|Orders       |Orders.csv       |Order_Estimated_Delivery_Date|TimestampType()|99441    |
+|Customer_List|Customer_List.csv|Customer_Trx_ID              |StringType()   |102727   |
+|Customer_List|Customer_List.csv|Subscriber_ID                |StringType()   |102727   |
+|Customer_List|Customer_List.csv|Subscribe_Date               |DateType()     |102727   |
+|Customer_List|Customer_List.csv|First_Order_Date             |DateType()     |102727   |
+|Customer_List|Customer_List.csv|Customer_Postal_Code         |StringType()   |102727   |
+|Customer_List|Customer_List.csv|Customer_City                |StringType()   |102727   |
+|Customer_List|Customer_List.csv|Customer_Country             |StringType()   |102727   |
+|Customer_List|Customer_List.csv|Customer_Country_Code        |StringType()   |102727   |
+|Customer_List|Customer_List.csv|Age                          |IntegerType()  |102727   |
+|Customer_List|Customer_List.csv|Gender                       |StringType()   |102727   |
+|Order_Items  |Order_Items.csv  |Order_ID                     |StringType()   |112650   |
+|Order_Items  |Order_Items.csv  |Order_Item_ID                |IntegerType()  |112650   |
+|Order_Items  |Order_Items.csv  |Product_ID                   |StringType()   |112650   |
+|Order_Items  |Order_Items.csv  |Seller_ID                    |StringType()   |112650   |
+|Order_Items  |Order_Items.csv  |Shipping_Limit_Date          |TimestampType()|112650   |
+|Order_Items  |Order_Items.csv  |Price                        |DoubleType()   |112650   |
+|Order_Items  |Order_Items.csv  |Freight_Value                |DoubleType()   |112650   |
+|Products     |Products.csv     |Product_ID                   |StringType()   |32951    |
+|Products     |Products.csv     |Product_Category_Name        |StringType()   |32951    |
+|Products     |Products.csv     |Product_Weight_Gr            |IntegerType()  |32951    |
+|Products     |Products.csv     |Product_Length_Cm            |IntegerType()  |32951    |
+|Products     |Products.csv     |Product_Height_Cm            |IntegerType()  |32951    |
+|Products     |Products.csv     |Product_Width_Cm             |IntegerType()  |32951    |
+|Order_Reviews|Order_Reviews.csv|Review_ID                    |StringType()   |99270    |
+|Order_Reviews|Order_Reviews.csv|Order_ID                     |StringType()   |99270    |
+|Order_Reviews|Order_Reviews.csv|Review_Score                 |StringType()   |99270    |
+|Order_Reviews|Order_Reviews.csv|Review_Comment_Title_En      |StringType()   |99270    |
+|Order_Reviews|Order_Reviews.csv|Review_Comment_Message_En    |StringType()   |99270    |
+|Order_Reviews|Order_Reviews.csv|Review_Creation_Date         |StringType()   |99270    |
+|Order_Reviews|Order_Reviews.csv|Review_Answer_Timestamp      |TimestampType()|99270    |
++-------------+-----------------+-----------------------------+---------------+---------+
+
